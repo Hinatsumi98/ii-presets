@@ -9,8 +9,11 @@
             "version": "1.0.0",
             "configVersion": 35,
             "path": "presets/morgan",
-            "updatedAt": "2026-12-03T04:51:53Z",
-            "wallpaper": "presets/morgan/wallpaper.jpg"
+            "updatedAt": "2026-12-03T04:55:53Z",
+            "wallpaper": "presets/morgan/wallpaper.jpg",
+            "screenshots": [
+                "presets/morgan/screenshots/1-027bece2.png"
+            ]
         }
     ]
 }
