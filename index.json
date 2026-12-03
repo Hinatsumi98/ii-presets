@@ -13,6 +13,16 @@
             "screenshots": [
                 "presets/config/screenshots/1-b031a1c8.png"
             ]
+        },
+        {
+            "id": "morgan",
+            "name": "Morgan",
+            "description": "",
+            "version": "1.0.0",
+            "configVersion": 35,
+            "path": "presets/morgan",
+            "updatedAt": "2026-12-03T04:51:53Z",
+            "wallpaper": "presets/morgan/wallpaper.jpg"
         }
     ]
 }

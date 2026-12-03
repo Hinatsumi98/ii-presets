@@ -5,6 +5,7 @@ Community presets collection for [Illogical Impulse](https://github.com/vaxerski
 ## Available Presets
 
 - **config** (`config`, v1.0.1)
+- **Morgan** (`morgan`, v1.0.0)
 
 ## How to Install
 
