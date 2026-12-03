@@ -6,10 +6,10 @@
             "id": "config",
             "name": "config",
             "description": "",
-            "version": "1.0.0",
+            "version": "1.0.1",
             "configVersion": 35,
             "path": "presets/config",
-            "updatedAt": "2026-12-03T03:46:21Z",
+            "updatedAt": "2026-12-03T04:32:51Z",
             "screenshots": [
                 "presets/config/screenshots/1-a0348d20.png"
             ]

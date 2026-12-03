@@ -3,13 +3,18 @@
     "name": "config",
     "author": "Hinatsumi98",
     "description": "",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "configVersion": 35,
     "config": "config.json",
     "screenshots": [
         "screenshots/1-a0348d20.png"
     ],
     "changelog": [
+        {
+            "version": "1.0.1",
+            "date": "2026-12-02",
+            "notes": "minor"
+        },
         {
             "version": "1.0.0",
             "date": "2026-12-02",

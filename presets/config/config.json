@@ -250,7 +250,7 @@
         "useBackgroundOverviewAlways": false,
         "useSeparateLightModeWallpaper": false,
         "useSeparateLockscreenWallpaper": false,
-        "useWallpaperEngine": true,
+        "useWallpaperEngine": false,
         "videoBackend": "mpvpaper",
         "videoDownscale": true,
         "videoFrameTimes": [],
@@ -258,8 +258,8 @@
         "videoPauseWhenWindowsOpen": false,
         "wallpaperAnimation": "",
         "wallpaperEngineAssetsPath": "",
-        "wallpaperEngineId": "3048979552",
-        "wallpaperPath": "3048979552",
+        "wallpaperEngineId": "2524102269",
+        "wallpaperPath": "$HOME/Downloads/__morgan_le_fay_fate_and_1_more_drawn_by_idass_idass16__sample-f8c46a9d184aa154751de67609118deb.jpg",
         "widgets": {
             "ai_chat": {
                 "enable": false,
@@ -947,6 +947,27 @@
                 "widgetSize": 100,
                 "x": 400,
                 "y": 120
+            },
+            "github_contributions": {
+                "colorMode": "github",
+                "highlightToday": true,
+                "showLabels": true,
+                "showLegend": true,
+                "showStats": true
+            },
+            "github_contributions_1x2": {
+                "enable": false,
+                "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
+            },
+            "github_contributions_2x1": {
+                "enable": false,
+                "placementStrategy": "free",
+                "widgetSize": 100,
+                "x": 200,
+                "y": 200
             },
             "gridStep": 10,
             "grid_card_clock": {
@@ -1990,7 +2011,7 @@
                 {
                     "centered": false,
                     "id": "shell_update_indicator",
-                    "visible": true
+                    "visible": false
                 }
             ],
             "left": [
