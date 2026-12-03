@@ -3,18 +3,6 @@
     "author": "Hinatsumi98",
     "presets": [
         {
-            "id": "config",
-            "name": "config",
-            "description": "",
-            "version": "1.0.1",
-            "configVersion": 35,
-            "path": "presets/config",
-            "updatedAt": "2026-12-03T04:33:53Z",
-            "screenshots": [
-                "presets/config/screenshots/1-b031a1c8.png"
-            ]
-        },
-        {
             "id": "morgan",
             "name": "Morgan",
             "description": "",
