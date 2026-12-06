@@ -6,10 +6,10 @@
             "id": "morgan",
             "name": "Morgan",
             "description": "",
-            "version": "1.0.1",
+            "version": "1.0.2",
             "configVersion": 35,
             "path": "presets/morgan",
-            "updatedAt": "2026-12-05T06:31:13Z",
+            "updatedAt": "2026-12-06T07:00:46Z",
             "wallpaper": "presets/morgan/wallpaper.jpg",
             "screenshots": [
                 "presets/morgan/screenshots/1-aab9bcf6.png"

@@ -3,13 +3,18 @@
     "name": "Morgan",
     "author": "Hinatsumi98",
     "description": "",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "configVersion": 35,
     "config": "config.json",
     "screenshots": [
         "screenshots/1-aab9bcf6.png"
     ],
     "changelog": [
+        {
+            "version": "1.0.2",
+            "date": "2026-12-06",
+            "notes": "patch"
+        },
         {
             "version": "1.0.1",
             "date": "2026-12-05",
