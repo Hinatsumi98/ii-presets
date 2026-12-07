@@ -5,6 +5,7 @@ Community presets collection for [Illogical Impulse](https://github.com/vaxerski
 ## Available Presets
 
 - **Morgan** (`morgan`, v1.0.2)
+- **MaoMaoSide** (`maomaoside`, v1.0.0)
 
 ## How to Install
 

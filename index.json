@@ -14,6 +14,16 @@
             "screenshots": [
                 "presets/morgan/screenshots/1-aab9bcf6.png"
             ]
+        },
+        {
+            "id": "maomaoside",
+            "name": "MaoMaoSide",
+            "description": "",
+            "version": "1.0.0",
+            "configVersion": 35,
+            "path": "presets/maomaoside",
+            "updatedAt": "2026-12-07T03:17:37Z",
+            "wallpaper": "presets/maomaoside/wallpaper.png"
         }
     ]
 }

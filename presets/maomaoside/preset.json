@@ -1,0 +1,18 @@
+{
+    "schema": 1,
+    "name": "MaoMaoSide",
+    "author": "Hinatsumi98",
+    "description": "",
+    "version": "1.0.0",
+    "configVersion": 35,
+    "config": "config.json",
+    "screenshots": [],
+    "changelog": [
+        {
+            "version": "1.0.0",
+            "date": "2026-12-06",
+            "notes": "First release."
+        }
+    ],
+    "wallpaper": "wallpaper.png"
+}
