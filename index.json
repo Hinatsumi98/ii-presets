@@ -22,8 +22,11 @@
             "version": "1.0.0",
             "configVersion": 35,
             "path": "presets/maomaoside",
-            "updatedAt": "2026-12-07T03:17:37Z",
-            "wallpaper": "presets/maomaoside/wallpaper.png"
+            "updatedAt": "2026-12-07T05:48:45Z",
+            "wallpaper": "presets/maomaoside/wallpaper.png",
+            "screenshots": [
+                "presets/maomaoside/screenshots/1-548d297a.png"
+            ]
         }
     ]
 }
